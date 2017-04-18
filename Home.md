@@ -1,16 +1,15 @@
 ## Subject
 **Mandatory part** - to create a small fractal exploration program. Here is a list of requirements:  
+* Software should offer at least 3 different types of fractals, from which at least the Julia set and the Mandelbrot set (a third fractal is my choice).  
   
-**1.** Software should offer at least 3 different types of fractals, from which at least the Julia set and the Mandelbrot set (a third fractal is my choice).  
-  
-**2.** It must be possible to vary the mouse (without clicking) the parameter of the Julia
+* It must be possible to vary the mouse (without clicking) the parameter of the Julia
 set. The other types of fractal, it is left to your option.  
   
-**3.** The mouse wheel zooms in and out on the current mouse position, and this in a quasi infinite way (modulo the limits of the machine). This is the same principle of fractals.  
+* The mouse wheel zooms in and out on the current mouse position, and this in a quasi infinite way (modulo the limits of the machine). This is the same principle of fractals.  
   
-**4.** There must be a minimum play of color to feel the depth of each fractal.  
+* There must be a minimum play of color to feel the depth of each fractal.  
   
-**5.** A parameter is passed on the command line to define what type of fractal is to
+* A parameter is passed on the command line to define what type of fractal is to
 view. If there is no parameter provided, or if the parameter is invalid, the program
 displays a list of available parameters and exits.  
   
