@@ -16,7 +16,7 @@ displays a list of available parameters and exits.
 **Bonus part** - my imagination. Here is a list of bonuses, that I added to my project:  
 * Multithreaded calculating/recalculating scene.
 * Multiple Scenes in multiple windows, implemented through fork (an operation whereby a process creates a copy of itself).
-* Real time fractal recalculating/redrawing, depending on the position of the mouse,
+* Real time fractal recalculating/redrawing with visual changing, depending on the position of the mouse,
 * 3 additional fractals:
   * Sunflower
   * Recursive tree
