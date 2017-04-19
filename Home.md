@@ -21,4 +21,16 @@ displays a list of available parameters and exits.
   * Sunflower
   * Recursive tree
   * Mandelbrot in cube
-* 5 different color schemes.
+* 5 different color schemes.  
+## Mandelbrot
+![img 1](https://pp.userapi.com/c639418/v639418165/398f4/Lul7vC8sL6w.jpg)
+Take a closer look:  
+![gif 0](https://github.com/kandreyc/additionalthing/blob/master/g00.gif)
+## Julia
+![img 2](https://pp.userapi.com/c639418/v639418165/398fe/5a5wjbuJbsY.jpg)  
+Real time redrawing, depending on the position of the mouse with a psychedelic color:  
+![gif 2](https://github.com/kandreyc/additionalthing/blob/master/g01.gif?raw=true)
+## Sunflower
+![img 3](https://pp.userapi.com/c639418/v639418165/39912/wFla1i7301I.jpg)
+## Recursive tree
+![gif 1](https://github.com/kandreyc/additionalthing/blob/master/g1.gif)
